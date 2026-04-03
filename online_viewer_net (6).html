@@ -1,0 +1,1470 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hong Kong - The Cinematic Journey: 4 Ngày 3 Đêm Của Kẻ Mê Visual & Nhiếp Ảnh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* General Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #1a2a6c 0%, #b21f1f 50%, #fdbb2d 100%); /* Deep, cinematic gradient */
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.45);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #1a2a6c 0%, #b21f1f 50%, #fdbb2d 100%);
+            color: white;
+            padding: 70px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1549480112-9118e69222c1?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover; /* Iconic HK skyline */
+            opacity: 0.35;
+            z-index: 0;
+            filter: grayscale(30%);
+            transition: opacity 0.5s ease;
+        }
+        .header:hover::before {
+             opacity: 0.2; /* Subtle hover effect */
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.2em;
+            margin-bottom: 20px;
+            font-weight: 900;
+            text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.6);
+            letter-spacing: 2px;
+        }
+
+        .header p {
+            font-size: 1.5em;
+            opacity: 0.98;
+            margin-bottom: 10px;
+            font-weight: 600;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+        }
+
+        .trip-info {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .info-item {
+            background: rgba(255, 255, 255, 0.28);
+            padding: 18px 35px;
+            border-radius: 50px;
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .info-item:hover {
+            background: rgba(255, 255, 255, 0.35);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .info-item strong {
+            display: block;
+            font-size: 0.95em;
+            opacity: 0.9;
+            margin-bottom: 5px;
+        }
+
+        /* Content */
+        .content {
+            padding: 50px;
+            flex-grow: 1;
+        }
+
+        /* Day Section */
+        .day-section {
+            margin-bottom: 80px;
+            page-break-inside: avoid;
+            background: #fdfdfd;
+            border-radius: 25px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+            padding: 40px;
+            position: relative;
+        }
+
+        .day-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+            border-bottom: 6px solid #b21f1f;
+            padding-bottom: 30px;
+            position: relative;
+        }
+        .day-header::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(to right, #b21f1f, #fdbb2d);
+            opacity: 0.7;
+        }
+
+
+        .day-number {
+            background: linear-gradient(45deg, #fdbb2d, #b21f1f);
+            color: white;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3.2em;
+            font-weight: 800;
+            margin-right: 30px;
+            flex-shrink: 0;
+            box-shadow: 0 10px 30px rgba(178, 31, 31, 0.5);
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        }
+
+        .day-info h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8em;
+            color: #1a2a6c;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .day-info p {
+            color: #555;
+            font-size: 1.25em;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .theme-tag {
+            display: inline-block;
+            background: #1a2a6c;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 1em;
+            font-weight: 600;
+            margin-top: 12px;
+            box-shadow: 0 4px 15px rgba(26, 42, 108, 0.3);
+        }
+
+        /* Time Blocks */
+        .time-block {
+            background: #fdfdfd;
+            border-left: 8px solid #fdbb2d;
+            padding: 35px;
+            margin-bottom: 35px;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+            position: relative;
+        }
+
+        .time-block:hover {
+            box-shadow: 0 10px 30px rgba(253, 187, 45, 0.3);
+            transform: translateY(-5px);
+        }
+
+        .time-label {
+            color: #b21f1f;
+            font-weight: 700;
+            font-size: 1.3em;
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .time-label::before {
+            content: '⏱️';
+            margin-right: 12px;
+            font-size: 1.25em;
+        }
+
+        .location-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2em;
+            color: #1a2a6c;
+            font-weight: 800;
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            line-height: 1.3;
+        }
+
+        .location-title::before {
+            content: '📍';
+            margin-right: 15px;
+            font-size: 1.2em;
+        }
+
+        .location-desc {
+            color: #444;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            font-size: 1.1em;
+        }
+
+        .shot-tips {
+            background: #e6f7ff;
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 6px solid #1a2a6c;
+            margin-bottom: 25px;
+        }
+
+        .shot-tips strong {
+            color: #1a2a6c;
+            display: block;
+            margin-bottom: 12px;
+            font-size: 1.2em;
+            font-weight: 700;
+        }
+
+        .shot-tips ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .shot-tips li {
+            color: #333;
+            margin-bottom: 10px;
+            padding-left: 32px;
+            position: relative;
+            font-size: 1em;
+        }
+
+        .shot-tips li::before {
+            content: '📸';
+            position: absolute;
+            left: 0;
+            font-size: 1.2em;
+        }
+
+        .search-keywords {
+            background: #fff8e1;
+            padding: 18px;
+            border-radius: 10px;
+            border-left: 5px solid #fdbb2d;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            font-size: 0.95em;
+            color: #8c713b;
+            font-weight: 500;
+        }
+
+        .search-keywords strong {
+            color: #fdbb2d;
+            font-weight: 700;
+            margin-right: 8px;
+        }
+
+        .food-section {
+            background: #ffebe6;
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 6px solid #ff9800;
+            margin-top: 25px;
+        }
+
+        .food-section strong {
+            color: #e65100;
+            display: block;
+            margin-bottom: 12px;
+            font-size: 1.2em;
+            font-weight: 700;
+        }
+
+        .food-section p {
+            color: #444;
+            font-size: 1em;
+            margin-bottom: 10px;
+        }
+        .food-section ul {
+            list-style: none;
+            margin-left: 0;
+            padding-left: 0;
+            color: #444;
+            font-size: 1em;
+        }
+        .food-section ul li {
+            margin-bottom: 5px;
+            padding-left: 25px;
+            position: relative;
+        }
+        .food-section ul li::before {
+            content: '🍜'; /* Food emoji */
+            position: absolute;
+            left: 0;
+        }
+
+        /* Image Gallery */
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+            margin-bottom: 40px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+            background: #f0f0f0;
+            aspect-ratio: 4/3; /* Common photo aspect ratio */
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.03) rotate(1deg);
+            box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            filter: brightness(0.95);
+            transition: filter 0.4s ease;
+        }
+        .gallery-item:hover img {
+            filter: brightness(1);
+        }
+
+        .image-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+            color: white;
+            padding: 18px 22px;
+            font-size: 1em;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        .image-caption strong {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 1.1em;
+            font-family: 'Playfair Display', serif;
+        }
+        .image-caption span {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        /* Summary Box */
+        .summary-box {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f);
+            color: white;
+            padding: 45px;
+            border-radius: 20px;
+            margin-top: 60px;
+            text-align: center;
+            box-shadow: 0 12px 45px rgba(0, 0, 0, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+        .summary-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1517726391480-e8f0003058a7?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover; /* Subtle map/textured background */
+            opacity: 0.1;
+            z-index: 0;
+        }
+        .summary-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .summary-box h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+        }
+
+        .summary-stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 35px;
+        }
+
+        .stat {
+            background: rgba(255, 255, 255, 0.25);
+            padding: 22px 35px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            flex: 1 1 220px;
+            max-width: 280px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        .stat:hover {
+            background: rgba(255, 255, 255, 0.35);
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+
+        .stat-label {
+            font-size: 1.1em;
+            opacity: 0.95;
+            font-weight: 500;
+        }
+
+        /* Footer */
+        .footer {
+            background: #222;
+            padding: 40px;
+            text-align: center;
+            color: #ccc;
+            border-top: 1px solid #444;
+            font-size: 1em;
+            line-height: 1.7;
+        }
+
+        .footer p {
+            margin-bottom: 15px;
+        }
+        .footer strong {
+            color: #fdbb2d;
+            font-weight: 700;
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                border: none;
+                margin: 0;
+                width: 100%;
+                border-radius: 0;
+            }
+            .header, .footer {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+                background: #f0f0f0 !important; /* Lighter for print */
+                color: #333 !important;
+                box-shadow: none;
+                padding: 20px;
+            }
+            .header::before {
+                opacity: 0.05 !important;
+            }
+            .day-section {
+                page-break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ddd;
+                padding: 20px;
+                margin-bottom: 30px;
+                border-radius: 0;
+            }
+            .time-block {
+                box-shadow: none;
+                border: 1px solid #eee;
+                padding: 15px;
+                margin-bottom: 15px;
+                border-radius: 0;
+            }
+            .image-gallery {
+                grid-template-columns: 1fr; /* Stack images for print */
+                gap: 15px;
+                margin-top: 15px;
+                margin-bottom: 20px;
+            }
+            .gallery-item {
+                box-shadow: none;
+                border: 1px solid #eee;
+                border-radius: 0;
+                aspect-ratio: auto; /* Allow image to flow naturally */
+                height: auto;
+            }
+            .gallery-item img {
+                filter: none;
+            }
+            .image-caption {
+                position: static;
+                background: none;
+                color: #555;
+                padding: 10px 0 0;
+                font-size: 0.9em;
+            }
+            .image-caption strong {
+                font-size: 1em;
+                margin-bottom: 3px;
+                color: #333;
+            }
+            .summary-box {
+                box-shadow: none;
+                border: 1px solid #ddd;
+                background: #f0f0f0 !important;
+                color: #333 !important;
+                padding: 25px;
+                border-radius: 0;
+            }
+            .summary-box::before {
+                opacity: 0.05 !important;
+            }
+            .stat {
+                background: #fcfcfc;
+                border: 1px solid #ccc;
+                box-shadow: none;
+                padding: 15px 20px;
+                flex: 1 1 auto;
+                max-width: none;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            .header h1 {
+                font-size: 2.8em;
+            }
+            .header p {
+                font-size: 1.2em;
+            }
+            .trip-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .info-item {
+                width: 100%;
+                border-radius: 10px;
+                padding: 12px 20px;
+            }
+            .content {
+                padding: 20px;
+            }
+            .day-number {
+                width: 70px;
+                height: 70px;
+                font-size: 2.2em;
+                margin-right: 15px;
+            }
+            .day-info h2 {
+                font-size: 2em;
+            }
+            .day-info p {
+                font-size: 1em;
+            }
+            .theme-tag {
+                font-size: 0.9em;
+                padding: 6px 15px;
+            }
+            .time-block {
+                padding: 20px;
+                margin-bottom: 20px;
+            }
+            .time-label {
+                font-size: 1.1em;
+                margin-bottom: 10px;
+            }
+            .location-title {
+                font-size: 1.6em;
+                margin-bottom: 10px;
+            }
+            .location-desc {
+                font-size: 0.95em;
+                margin-bottom: 15px;
+            }
+            .shot-tips, .food-section {
+                padding: 15px;
+                margin-bottom: 15px;
+            }
+            .shot-tips strong, .food-section strong {
+                font-size: 1.05em;
+            }
+            .shot-tips li, .food-section p, .food-section ul li {
+                font-size: 0.9em;
+                padding-left: 25px;
+            }
+            .search-keywords {
+                font-size: 0.85em;
+                padding: 12px;
+            }
+            .image-gallery {
+                grid-template-columns: 1fr;
+                gap: 15px;
+                margin-top: 20px;
+                margin-bottom: 25px;
+            }
+            .image-caption {
+                font-size: 0.9em;
+                padding: 12px 15px;
+            }
+            .image-caption strong {
+                font-size: 1em;
+            }
+            .summary-box {
+                padding: 30px;
+                margin-top: 40px;
+            }
+            .summary-box h3 {
+                font-size: 2em;
+            }
+            .summary-stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .stat {
+                max-width: 100%;
+                padding: 18px 25px;
+            }
+            .stat-number {
+                font-size: 2.2em;
+            }
+            .stat-label {
+                font-size: 1em;
+            }
+            .footer {
+                padding: 25px;
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header: Đại cảnh mở màn, đầy cảm hứng Visual -->
+        <div class="header">
+            <div class="header-content">
+                <h1>🎬 HONG KONG - THE CINEMATIC JOURNEY</h1>
+                <p>Khám phá Hòn ngọc Phương Đông qua lăng kính của kẻ mê Visual & Nhiếp Ảnh!</p>
+                <div class="trip-info">
+                    <div class="info-item">
+                        <strong>Hotel Base</strong>
+                        Best Western Plus Hong Kong
+                    </div>
+                    <div class="info-item">
+                        <strong>Food Budget (Expect)</strong>
+                        ~200 HKD/pax/meal (Let's splurge wisely!)
+                    </div>
+                    <div class="info-item">
+                        <strong>Team Creative</strong>
+                        5 Visual Artists (2 Gents, 3 Ladies)
+                    </div>
+                    <div class="info-item">
+                        <strong>Transportation Mode</strong>
+                        MTR, Taxis & Our Creative Legs!
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content: Đi sâu vào từng cảnh phim cuộc sống -->
+        <div class="content">
+
+            <!-- NGÀY 1: Nhập Vai Thám Tử & Khám Phá Phố Cổ Bí Ẩn -->
+            <div class="day-section">
+                <div class="day-header">
+                    <div class="day-number">1</div>
+                    <div class="day-info">
+                        <h2>SHEUNG WAN → CENTRAL</h2>
+                        <p>🎥 Bước chân vào bối cảnh "Bằng Chứng Thép" & "Lực Lượng Phản Ứng"</p>
+                        <span class="theme-tag">Visual Focus: Phố cổ, kiến trúc, sự tương phản</span>
+                    </div>
+                </div>
+
+                <!-- Sáng: Phố Cổ & Hương Vị Sớm Mai -->
+                <div class="time-block">
+                    <div class="time-label">08:00 - 11:30 | Sáng - Khởi động với Nét Cũ Kỹ</div>
+                    
+                    <div class="location-title">Des Voeux Road West - Nơi Thời Gian Ngừng Lại</div>
+                    <div class="location-desc">
+                        Chỉ cách khách sạn vài bước chân, Des Voeux Road West mở ra một thế giới Hong Kong cổ kính, đối lập hoàn toàn với sự hào nhoáng của Central. Những cửa tiệm đồ khô truyền thống với vi cá, lạp xưởng treo lủng lẳng, và đặc biệt là những **biển hiệu chữ Hán khổng lồ, cũ kỹ** - một phông nền điện ảnh tự nhiên không thể bỏ lỡ. Đây là nơi hoàn hảo để bắt đầu câu chuyện visual của chúng ta!
+                    </div>
+
+                    <div class="shot-tips">
+                        <strong>📸 Góc Chụp "Đắt Giá" & Hướng Dẫn:</strong>
+                        <ul>
+                            <li><strong>"Bối cảnh TVB" góc rộng:</strong> Đứng ở một góc phố, sử dụng lens góc rộng để chụp toàn cảnh con đường, với các biển hiệu chữ Hán chiếm lấy bầu trời. Một hoặc hai người trong nhóm đi bộ ngang qua, tạo điểm nhấn và motion. **Timing:** Sáng sớm khi ánh sáng xiên nhẹ, hoặc chiều muộn để lấy ánh đèn vàng bắt đầu lên.</li>
+                            <li><strong>Cận cảnh "Kẻ Điều Tra":</strong> Một thành viên quay lưng về phía máy ảnh, đang nhìn chăm chú vào một biển hiệu cũ kỹ, hoặc một món đồ khô. Ảnh nên tập trung vào chi tiết và biểu cảm lưng. Dùng khẩu độ lớn để làm mờ phông nền, nổi bật chủ thể.</li>
+                            <li><strong>Đèn lồng & Hàng hóa:</strong> Chụp những chi tiết nhỏ như đèn lồng đỏ treo trước cửa, hay những túi đồ khô đầy màu sắc. Đây là "textures" giúp kể câu chuyện về văn hóa.</li>
+                        </ul>
+                    </div>
+                    <div class="search-keywords">
+                        <strong>🔍 Search & Verify Visuals:</strong> "Des Voeux Road West Hong Kong vintage signs", "Sheung Wan dry seafood street photography", "Hong Kong traditional shopfronts"
+                    </div>
+
+                    <div class="food-section">
+                        <strong>🥢 Ăn Sáng "Khởi Đầu Ngày Mới" (Cha Chaan Teng):</strong>
+                        <ul>
+                            <li><strong>Địa điểm:</strong> Bất kỳ Cha Chaan Teng nào mà bạn thấy đông đúc và hấp dẫn trên Des Voeux Road West hoặc các con phố lân cận Sheung Wan.</li>
+                            <li><strong>Visual Food:</strong> Mì hoành thánh (Wonton Noodles) nóng hổi, xá xíu (Char Siu) bóng bẩy, hay Yuenyeung (cà phê + trà sữa) trong ly thủy tinh cổ điển. Hãy chụp cận cảnh hơi nước bốc lên từ bát mì!</li>
+                            <li><strong>Budget:</strong> ~40-50 HKD/người (vừa ngon, vừa "đã" visual).</li>
+                        </ul>
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1594958172938-1f1e967a5b3a?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Des Voeux Road West Old Signs">
+                            <div class="image-caption"><strong>Des Voeux Road West</strong><br><span>Biển hiệu chữ Hán khổng lồ - Nét điện ảnh Hong Kong xưa.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1629828551401-447551dd6c1c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Hong Kong Dry Seafood Shop">
+                            <div class="image-caption"><strong>Cửa tiệm đồ khô</strong><br><span>Chi tiết văn hóa và màu sắc đặc trưng.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1598442220464-96408226021a?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Wonton Noodles Hong Kong">
+                            <div class="image-caption"><strong>Mì Hoành Thánh</strong><br><span>Món ăn sáng ấm bụng, visual ngon mắt.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trưa: Đồn Cảnh Sát "Phim Ảnh" -->
+                <div class="time-block">
+                    <div class="time-label">11:45 - 14:00 | Trưa - Tai Kwun (Đại Quán)</div>
+                    
+                    <div class="location-title">Tai Kwun - Trung Tâm Di Sản & Góc Sống Ảo Chất Ngất</div>
+                    <div class="location-desc">
+                        Tai Kwun, viên ngọc quý giữa Central, từng là trụ sở cảnh sát và nhà tù Victoria. Kiến trúc **gạch đỏ Anh quốc cổ kính, hành lang vòm cung và các ô cửa sổ sắt nghệ thuật** biến nơi đây thành một phim trường khổng lồ. Đây chính là bối cảnh lý tưởng để tái hiện những cảnh quay "phim hình sự TVB" với thần thái lạnh lùng, bí ẩn!
+                    </div>
+
+                    <div class="shot-tips">
+                        <strong>📸 Góc Chụp "Đắt Giá" & Hướng Dẫn:</strong>
+                        <ul>
+                            <li><strong>"Thám Tử Bước Ra":</strong> Chụp cả nhóm ở cổng chính với kiến trúc gạch đỏ hùng vĩ phía sau. Để một hoặc hai thành viên bước đi dứt khoát, tạo cảm giác "vừa giải quyết xong vụ án". Sử dụng ống kính tele nhẹ để nén không gian, làm nổi bật kiến trúc.</li>
+                            <li><strong>Hành lang "Điệp Vụ":</strong> Góc chụp từ đầu hành lang dài, lấy perspective sâu, với ánh sáng xiên qua các cửa sổ. Một thành viên đứng tựa vào cột hoặc đi bộ chậm rãi. **Visual effect:** Thêm hiệu ứng khói hoặc bụi để tăng kịch tính.</li>
+                            <li><strong>Cầu thang "Vén Màn Bí Mật":</strong> Các cầu thang xoắn ốc bằng sắt hoặc cầu thang gạch đỏ là nơi tuyệt vời cho những shot từ trên xuống/dưới lên, tạo cảm giác bí ẩn hoặc khám phá.</li>
+                        </ul>
+                    </div>
+                    <div class="search-keywords">
+                        <strong>🔍 Search & Verify Visuals:</strong> "Tai Kwun Hong Kong red brick architecture", "Tai Kwun Central Police Station photos", "Tai Kwun cinematic shots"
+                    </div>
+
+                    <div class="food-section">
+                        <strong>🍽️ Ăn Trưa "Nhà Hàng Cảnh Sát" (Gần Tai Kwun):</strong>
+                        <ul>
+                            <li><strong>Địa điểm:</strong> Luk On Quei hoặc Tim Ho Wan (chi nhánh Central) để thưởng thức Dim sum chất lượng cao, hoặc các quán mì xá xíu truyền thống gần đó.</li>
+                            <li><strong>Visual Food:</strong> Há cảo tôm tươi trong xửng hấp, xíu mại vàng ươm, hoặc cơm/mì heo quay giòn rụm. Chụp cận cảnh từng món ăn, lấy chi tiết texture và màu sắc.</li>
+                            <li><strong>Budget:</strong> ~150-180 HKD/người (đáng để đầu tư cho một bữa trưa ngon miệng và đủ năng lượng).</li>
+                        </ul>
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Tai Kwun Hong Kong Entrance">
+                            <div class="image-caption"><strong>Tai Kwun Entrance</strong><br><span>Cổng chính gạch đỏ - Vẻ đẹp hùng vĩ của lịch sử.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Tai_Kwun_at_Central%2C_Hong_Kong.jpg/1024px-Tai_Kwun_at_Central%2C_Hong_Kong.jpg" alt="Tai Kwun Corridor">
+                            <div class="image-caption"><strong>Hành lang Tai Kwun</strong><br><span>Góc chụp "điệp vụ" với ánh sáng và perspective.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1598442220464-96408226021a?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Dim Sum Lunch">
+                            <div class="image-caption"><strong>Dim Sum</strong><br><span>Bữa trưa ngon miệng tại Central.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chiều: Thang Cuốn Của Những Cuộc Gặp Gỡ Định Mệnh -->
+                <div class="time-block">
+                    <div class="time-label">14:30 - 18:00 | Chiều - Central Mid-Levels Escalator</div>
+                    
+                    <div class="location-title">Central Mid-Levels Escalator - Dòng Chảy Đô Thị</div>
+                    <div class="location-desc">
+                        Hệ thống thang cuốn ngoài trời dài nhất thế giới, không chỉ là phương tiện di chuyển mà còn là một **biểu tượng văn hóa, một bối cảnh phim kinh điển** (điển hình là "Trùng Khánh Sâm Lâm"). Cảm giác lướt qua các con phố, ngắm nhìn cuộc sống Hong Kong từ một góc độ độc đáo sẽ mang lại những shot ảnh chuyển động đầy nghệ thuật.
+                    </div>
+
+                    <div class="shot-tips">
+                        <strong>📸 Góc Chụp "Đắt Giá" & Hướng Dẫn:</strong>
+                        <ul>
+                            <li><strong>"Khoảnh Khắc Vô Tình":</strong> Cả nhóm dàn hàng ngang trên thang cuốn, quay mặt ra phía bên ngoài để lấy các tòa nhà cao tầng và đường phố làm phông nền. Chụp ở chế độ liên tục để bắt khoảnh khắc tự nhiên, như thể đang trò chuyện hoặc ngắm cảnh.</li>
+                            <li><strong>Perspective "Đuổi Bắt":</strong> Đứng ở đầu hoặc cuối thang cuốn, chụp góc thấp/cao để lấy toàn bộ đường cong và chiều dài của thang cuốn, tạo cảm giác dẫn dắt, như một cảnh rượt đuổi trong phim.</li>
+                            <li><strong>Chụp xuyên qua:</strong> Tìm các cầu đi bộ hoặc ban công xung quanh thang cuốn, chụp xuyên qua các khung cửa hoặc vật cản để tạo hiệu ứng "quan sát từ xa", tăng tính điện ảnh.</li>
+                        </ul>
+                    </div>
+                    <div class="search-keywords">
+                        <strong>🔍 Search & Verify Visuals:</strong> "Central Mid-Levels Escalator photography", "Hong Kong escalator cinematic", "Mid-Levels Escalator street view"
+                    </div>
+
+                    <div class="food-section">
+                        <strong>☕ Ăn Chiều Nhẹ "Giữa Phố Xa" (Dọc Mid-Levels):</strong>
+                        <ul>
+                            <li><strong>Địa điểm:</strong> Các quán cà phê nhỏ xinh dọc đường hoặc một Cha Chaan Teng gần đó.</li>
+                            <li><strong>Visual Food:</strong> Egg Tart vàng óng, Bánh mì nướng bơ dứa (Bolo Bao) giòn rụm cùng một ly trà sữa Hong Kong mát lạnh. Chụp cận cảnh thức uống với background phố xá nhòe đi.</li>
+                            <li><strong>Budget:</strong> ~50-70 HKD/người (tối ưu năng lượng cho buổi tối).</li>
+                        </ul>
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1557997579-247065961e12?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Mid-Levels Escalator Day">
+                            <div class="image-caption"><strong>Mid-Levels Escalator</strong><br><span>Dòng chảy cuộc sống trên thang cuốn huyền thoại.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1574880597148-5c4d3d20a061?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Hong Kong Egg Tart">
+                            <div class="image-caption"><strong>Egg Tart</strong><br><span>Món ăn vặt chiều quen thuộc, vàng ươm.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1617436034173-e38058498960?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Hong Kong Milk Tea">
+                            <div class="image-caption"><strong>Hong Kong Milk Tea</strong><br><span>Ly trà sữa làm dịu mát buổi chiều.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tối: Lan Quế Phường - Bản Giao Hưởng Ánh Sáng -->
+                <div class="time-block">
+                    <div class="time-label">18:30 - 21:00 | Tối - Lan Kwai Fong & Nightlife</div>
+                    
+                    <div class="location-title">Lan Kwai Fong (Lan Quế Phường) - Nơi Ánh Sáng Kể Chuyện</div>
+                    <div class="location-desc">
+                        Khi màn đêm buông xuống, Lan Kwai Fong biến thành một sân khấu ánh sáng rực rỡ. Những con dốc lên xuống, các quán bar với **ánh đèn neon đủ màu sắc** tạo nên một khung cảnh sôi động, có chút huyền ảo và đầy chất "điện ảnh noir". Đây là nơi các nhân vật TVB thường hẹn hò, vui chơi, hay thậm chí là "giải quyết ân oán".
+                    </div>
+
+                    <div class="shot-tips">
+                        <strong>📸 Góc Chụp "Đắt Giá" & Hướng Dẫn:</strong>
+                        <ul>
+                            <li><strong>"Bản giao hưởng Neon":</strong> Chụp ảnh phơi sáng (long exposure) để biến các vệt đèn xe thành dải màu nghệ thuật, hoặc sử dụng chế độ ban đêm trên điện thoại/máy ảnh để ghi lại sự rực rỡ của biển hiệu. Chụp từ góc cao (nếu có thể) để lấy toàn cảnh con dốc.</li>
+                            <li><strong>Chụp chân dung "Đèn Phố":</strong> Đặt một thành viên đứng trước một biển hiệu neon nổi bật (màu đỏ, xanh, vàng), để ánh sáng hắt lên khuôn mặt. Dùng khẩu độ lớn để tạo bokeh (hiệu ứng mờ nền) lung linh.</li>
+                            <li><strong>Motion Blur "Dòng Người":</strong> Cả nhóm đi bộ cùng nhau, một người quay lại và chụp (hoặc dùng tripod), lấy hiệu ứng motion blur của dòng người và ánh đèn xung quanh, tạo cảm giác chuyển động không ngừng.</li>
+                        </ul>
+                    </div>
+                    <div class="search-keywords">
+                        <strong>🔍 Search & Verify Visuals:</strong> "Lan Kwai Fong neon photography", "Hong Kong night street lights", "LKF cinematic night shots"
+                    </div>
+
+                    <div class="food-section">
+                        <strong>🍽️ Ăn Tối "Giai Điệu Đêm" (Gần LKF/Central):</strong>
+                        <ul>
+                            <li><strong>Địa điểm:</strong> Có rất nhiều lựa chọn từ các quán ăn địa phương đến nhà hàng tầm trung quanh khu Lan Kwai Fong hoặc Central.</li>
+                            <li><strong>Visual Food:</strong> Cơm gà quay hoặc vịt quay với lớp da bóng bẩy, mì xá xíu đậm đà. Có thể kết thúc bằng một ly bia địa phương.</li>
+                            <li><strong>Budget:</strong> ~120-180 HKD/người (tùy lựa chọn).</li>
+                        </ul>
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1520763185298-1b434c919eba?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Lan Kwai Fong Night Neon">
+                            <div class="image-caption"><strong>Lan Kwai Fong</strong><br><span>Bản giao hưởng ánh sáng neon rực rỡ đêm.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1547592166-7aae4d755744?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Hong Kong Night Street">
+                            <div class="image-caption"><strong>Đường phố Lan Kwai Fong</strong><br><span>Sự sống động của khu nightlife.</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NGÀY 2: Nhịp Sống Phố Chợ & Những Bí Mật Về Đêm -->
+            <div class="day-section">
+                <div class="day-header">
+                    <div class="day-number">2</div>
+                    <div class="day-info">
+                        <h2>TSIM SHA TSUI → MONG KOK → TEMPLE STREET</h2>
+                        <p>🎥 "Đời Sống Chợ Đêm" - Hơi Thở Giang Hồ & Cảm Xúc Điện Ảnh</p>
+                        <span class="theme-tag">Visual Focus: Skyline, văn hóa chợ, street food, neon đêm</span>
+                    </div>
+                </div>
+
+                <!-- Sáng: Đại Cảnh Mở Màn Bên Vịnh -->
+                <div class="time-block">
+                    <div class="time-label">09:00 - 12:00 | Sáng - Victoria Harbour & Avenue of Stars</div>
+                    
+                    <div class="location-title">Victoria Harbour & Avenue of Stars - Tráng Lệ Bình Minh</div>
+                    <div class="location-desc">
+                        Sáng nay, chúng ta di chuyển sang Tsim Sha Tsui (TST) để chiêm ngưỡng **skyline ngoạn mục của Hong Kong Island** từ phía Kowloon. Victoria Harbour là bối cảnh tráng lệ của vô vàn bộ phim. Dạo bước trên Đại lộ Ngôi Sao, tìm dấu tay của các huyền thoại điện ảnh Hong Kong và chụp những bức ảnh "vinh quang" của riêng bạn.
+                    </div>
+
+                    <div class="shot-tips">
+                        <strong>📸 Góc Chụp "Đắt Giá" & Hướng Dẫn:</strong>
+                        <ul>
+                            <li><strong>"Đại cảnh điện ảnh":</strong> Cả nhóm tạo dáng trước toàn cảnh skyline Hong Kong Island, đặc biệt vào buổi sáng với ánh nắng dịu nhẹ chiếu vào các tòa nhà. Sử dụng ống kính góc rộng hoặc chụp panorama.</li>
+                            <li><strong>"Dấu chân huyền thoại":</strong> Chụp cận cảnh bàn tay của một thành viên đặt lên dấu tay của ngôi sao yêu thích, hoặc chụp chân dung với bức tượng Lý Tiểu Long. Focus vào cảm xúc ngưỡng mộ.</li>
+                            <li><strong>Tàu Star Ferry:</strong> Bắt một chuyến tàu Star Ferry ngắn qua lại giữa Central và TST để có những góc chụp độc đáo từ giữa vịnh, với cả hai bờ Hong Kong bao quát.</li>
+                        </ul>
+                    </div>
+                    <div class="search-keywords">
+                        <strong>🔍 Search & Verify Visuals:</strong> "Victoria Harbour Hong Kong day skyline", "Avenue of Stars Bruce Lee statue", "Hong Kong Star Ferry photography"
+                    </div>
+
+                    <div class="food-section">
+                        <strong>🥢 Ăn Sáng/Brunch "Ngắm Cảnh" (Gần TST Waterfront):</strong>
+                        <ul>
+                            <li><strong>Địa điểm:</strong> Các quán ăn địa phương hoặc quán Dim sum gần TST waterfront.</li>
+                            <li><strong>Visual Food:</strong> Một bữa Dim sum truyền thống với đủ loại há cảo, xíu mại, hoặc mì bò viên nóng hổi. Chụp ảnh bàn ăn với background là khung cửa sổ nhìn ra vịnh.</li>
+                            <li><strong>Budget:</strong> ~100-120 HKD/người.</li>
+                        </ul>
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1621532435552-a63e9f4a569b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Victoria Harbour Day Skyline">
+                            <div class="image-caption"><strong>Victoria Harbour</strong><br><span>Skyline Hong Kong tráng lệ dưới nắng.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Bruce_Lee_statue_at_the_Avenue_of_Stars.jpg/800px-Bruce_Lee_statue_at_the_Avenue_of_Stars.jpg" alt="Bruce Lee Statue">
+                            <div class="image-caption"><strong>Lý Tiểu Long</strong><br><span>Dấu chân của huyền thoại trên Đại lộ Ngôi Sao.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1549480112-9118e69222c1?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Star Ferry Hong Kong">
+                            <div class="image-caption"><strong>Star Ferry</strong><br><span>Trải nghiệm di chuyển và góc chụp độc đáo.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chiều: Thiên Đường Chợ Và Màu Sắc -->
+                <div class="time-block">
+                    <div class="time-label">13:00 - 18:00 | Chiều - Mong Kok Markets (Chợ Neon & Cá Vàng)</div>
+                    
+                    <div class="location-title">Mong Kok - Hơi Thở Của Cuộc Sống Đô Thị</div>
+                    <div class="location-desc">
+                        Mong Kok là khu vực đông dân nhất thế giới, một mê cung của những con hẻm, cửa hàng và các khu chợ đặc trưng. **Chợ Cá Vàng (Goldfish Market)** với những túi cá treo lủng lẳng tạo nên một bức tranh độc đáo. **Ladies Market** nhộn nhịp, và **Sneaker Street** đầy màu sắc. Đây là nơi bạn sẽ tìm thấy những góc chụp đầy năng lượng và cá tính.
+                    </div>
+
+                    <div class="shot-tips">
+                        <strong>📸 Góc Chụp "Đắt Giá" & Hướng Dẫn:</strong>
+                        <ul>
+                            <li><strong>Goldfish Market "Nghệ Thuật":</strong> Chụp cận cảnh những túi cá vàng trong nước, tạo hiệu ứng phản chiếu và màu sắc sống động. Một thành viên đứng giữa các hàng cá, nhìn chăm chú, tạo sự tương phản giữa con người và thiên nhiên nhỏ bé.</li>
+                            <li><strong>Ladies Market "Đam Mê Mua Sắm":</strong> Chụp cả nhóm đang lựa chọn đồ tại các quầy hàng, với ánh đèn và biển hiệu làm nền. Chụp từ góc cao (nếu có thể từ ban công quán cà phê nào đó) để lấy toàn cảnh sự nhộn nhịp.</li>
+                            <li><strong>Biển hiệu Neon "Vương Vãi":</strong> Ngay cả ban ngày, những biển hiệu neon cũ kỹ ở Mong Kok vẫn mang một vẻ đẹp riêng. Chụp từ dưới lên hoặc chụp nghiêng để lấy độ sâu.</li>
+                        </ul>
+                    </div>
+                    <div class="search-keywords">
+                        <strong>🔍 Search & Verify Visuals:</strong> "Mong Kok Goldfish Market photography", "Ladies Market Hong Kong street style", "Mong Kok neon signs daytime"
+                    </div>
+
+                    <div class="food-section">
+                        <strong>🍤 Ăn Vặt "Nghệ Thuật Đường Phố" (Street Food Mong Kok):</strong>
+                        <ul>
+                            <li><strong>Địa điểm:</strong> Dọc các con phố chợ ở Mong Kok, đặc biệt là quanh Ladies Market.</li>
+                            <li><strong>Visual Food:</strong> Cá viên cà ri (Curry Fish Balls) vàng óng, Eggette (bánh trứng gà non) nóng hổi, xiên nướng các loại. Chụp cận cảnh thức ăn với bàn tay cầm hoặc khói bốc lên.</li>
+                            <li><strong>Budget:</strong> ~80-100 HKD/người (tha hồ thử đủ món ngon).</li>
+                        </ul>
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561404?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Mong Kok Goldfish Market">
+                            <div class="image-caption"><strong>Goldfish Market</strong><br><span>Những túi cá vàng tạo nên một bức tranh độc đáo.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1552820728-8ac41f1ce891?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Ladies Market Hong Kong">
+                            <div class="image-caption"><strong>Ladies Market</strong><br><span>Sự nhộn nhịp và màu sắc của chợ đêm.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1587834789504-f58c70d49f65?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Hong Kong Street Food">
+                            <div class="image-caption"><strong>Street Food Mong Kok</strong><br><span>Hương vị đường phố khó cưỡng.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tối: Chợ Đêm Giảng Hồ & Bữa Ăn "Phá Án" -->
+                <div class="time-block">
+                    <div class="time-label">18:30 - 21:30 | Tối - Temple Street Night Market</div>
+                    
+                    <div class="location-title">Temple Street Night Market - Sân Khấu Của Đêm</div>
+                    <div class="location-desc">
+                        Chợ Đêm Temple Street chính là linh hồn của "đời sống chợ đêm Hong Kong" trong phim TVB, nơi những bí mật được hé lộ và những cuộc giao dịch diễn ra. **Ánh đèn vàng vọt, mùi thơm của đồ ăn vặt, tiếng ồn ào từ các quầy hàng** tạo nên một khung cảnh đầy kịch tính và chân thực. Đây là lúc chúng ta thực sự "nhập vai" vào thế giới đó.
+                    </div>
+
+                    <div class="shot-tips">
+                        <strong>📸 Góc Chụp "Đắt Giá" & Hướng Dẫn:</strong>
+                        <ul>
+                            <li><strong>"Bối cảnh huyền ảo":</strong> Chụp dọc con phố chợ đêm, lấy ánh đèn lồng, biển hiệu neon và dòng người đông đúc. Sử dụng chế độ chụp ban đêm hoặc phơi sáng để tạo hiệu ứng ánh sáng mờ ảo, lung linh.</li>
+                            <li><strong>Chân dung "Người Trong Cuộc":</strong> Một thành viên đứng ở góc tối, mặt được chiếu sáng bởi ánh đèn neon từ một quán hàng. Chụp cận mặt, lấy cảm xúc "như một nhân vật giang hồ".</li>
+                            <li><strong>Street Food "Nghệ Thuật":</strong> Cận cảnh các món ăn đang được chiên, nướng trên chảo nóng hổi. Focus vào hơi nước, màu sắc và độ giòn rụm của thức ăn.</li>
+                            <li><strong>Phản chiếu:</strong> Nếu có những vũng nước nhỏ trên đường, hãy chụp ảnh phản chiếu ánh đèn neon trên mặt nước để tạo hiệu ứng siêu thực.</li>
+                        </ul>
+                    </div>
+                    <div class="search-keywords">
+                        <strong>🔍 Search & Verify Visuals:</strong> "Temple Street Night Market photography", "Hong Kong night market street food", "Temple Street neon ambiance"
+                    </div>
+
+                    <div class="food-section">
+                        <strong>🍜 Bữa Tối "Phá Án" (Dai Pai Dong):</strong>
+                        <ul>
+                            <li><strong>Địa điểm:</strong> Hing Kee Restaurant (nổi tiếng với Claypot Rice) hoặc bất kỳ quán Dai Pai Dong nào bạn thấy hợp khẩu vị.</li>
+                            <li><strong>Visual Food:</strong> Cơm tay cầm (Claypot Rice) nghi ngút khói, hàu chiên trứng vàng giòn, hải sản xào cay. Chụp cận cảnh bát cơm nghi ngút khói, hoặc cảnh mọi người đang cùng nhau thưởng thức.</li>
+                            <li><strong>Budget:</strong> ~150-170 HKD/người (bữa tối hoành tráng, đậm chất địa phương).</li>
+                        </ul>
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1580959375944-abd7e991f971?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Temple Street Night Market">
+                            <div class="image-caption"><strong>Temple Street Night Market</strong><br><span>Ánh đèn và sự tấp nập của chợ đêm.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1567973822912-f7e8fce9c333?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Claypot Rice">
+                            <div class="image-caption"><strong>Cơm Tay Cầm</strong><br><span>Món ăn trứ danh của chợ đêm Temple Street.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1517726391480-e8f0003058a7?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Hong Kong Night Street Food">
+                            <div class="image-caption"><strong>Street Food</strong><br><span>Hương vị và màu sắc của đồ ăn đường phố.</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NGÀY 3: Tĩnh Lặng & Tuyệt Mỹ - Nơi Tâm Hồn Gặp Gỡ Ánh Sáng -->
+            <div class="day-section">
+                <div class="day-header">
+                    <div class="day-number">3</div>
+                    <div class="day-info">
+                        <h2>WONG TAI SIN → CHI LIN NUNNERY → VICTORIA PEAK</h2>
+                        <p>🎥 Hành trình tìm về bình yên & Đại cảnh lãng mạn cuối phim</p>
+                        <span class="theme-tag">Visual Focus: Tôn giáo, kiến trúc cổ, thiên nhiên, panorama</span>
+                    </div>
+                </div>
+
+                <!-- Sáng: Miếu Huỳnh Đại Tiên - Nơi Tâm Linh Thăng Hoa -->
+                <div class="time-block">
+                    <div class="time-label">08:30 - 11:00 | Sáng - Wong Tai Sin Temple</div>
+                    
+                    <div class="location-title">Wong Tai Sin Temple - Không Gian Tâm Linh Rực Rỡ</div>
+                    <div class="location-desc">
+                        Wong Tai Sin Temple là một bức tranh sống động của đời sống tâm linh Hong Kong. **Khói hương cuồn cuộn, kiến trúc rực rỡ sắc vàng đỏ, và những lồng đèn treo cao** tạo nên một không gian vừa trang nghiêm vừa huyền ảo. Đây là nơi bạn có thể ghi lại những khoảnh khắc tĩnh lặng, mang đậm bản sắc văn hóa Hong Kong.
+                    </div>
+
+                    <div class="shot-tips">
+                        <strong>📸 Góc Chụp "Đắt Giá" & Hướng Dẫn:</strong>
+                        <ul>
+                            <li><strong>"Vũ điệu Khói Hương":</strong> Tập trung chụp những cuộn khói hương lớn đang vươn lên bầu trời. Dùng ánh sáng ngược hoặc ánh sáng xiên để làm nổi bật làn khói. Một thành viên có thể đứng nhìn lên, tạo điểm nhấn.</li>
+                            <li><strong>Kiến trúc & Màu sắc:</strong> Chụp cận cảnh những chi tiết chạm khắc tinh xảo, những mái cong truyền thống, lồng đèn đỏ và các màu sắc rực rỡ của ngôi miếu. Tạo bố cục đối xứng để tôn lên vẻ đẹp kiến trúc.</li>
+                            <li><strong>Chân dung "Cầu Nguyện":</strong> Chụp một thành viên đang chắp tay cầu nguyện, hoặc đang xem quẻ. Focus vào biểu cảm trầm tư, thành kính.</li>
+                        </ul>
+                    </div>
+                    <div class="search-keywords">
+                        <strong>🔍 Search & Verify Visuals:</strong> "Wong Tai Sin Temple Hong Kong incense", "Wong Tai Sin temple architecture red gold", "Hong Kong traditional temple photos"
+                    </div>
+
+                    <div class="food-section">
+                        <strong>🥢 Ăn Sáng "Thanh Đạm & Ấm Áp" (Gần Wong Tai Sin):</strong>
+                        <ul>
+                            <li><strong>Địa điểm:</strong> Các quán ăn địa phương gần khu vực miếu.</li>
+                            <li><strong>Visual Food:</strong> Cháo trắng với dưa chuột muối, hoặc các loại bánh bao truyền thống (như bánh bao xá xíu, bánh bao chay). Chụp cận cảnh tô cháo bốc hơi nóng.</li>
+                            <li><strong>Budget:</strong> ~80 HKD/người.</li>
+                        </ul>
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1563810168-f9d268d6ff47?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Wong Tai Sin Incense">
+                            <div class="image-caption"><strong>Wong Tai Sin Temple</strong><br><span>Khói hương cuồn cuộn - Nét đẹp tâm linh huyền ảo.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1596791001004-984025d57d77?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Wong Tai Sin Architecture">
+                            <div class="image-caption"><strong>Kiến trúc Vàng-Đỏ</strong><br><span>Sự rực rỡ và tinh xảo trong từng chi tiết.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trưa: Thiền Viện Chí Liên - Ốc Đảo Thanh Bình -->
+                <div class="time-block">
+                    <div class="time-label">11:30 - 14:00 | Trưa - Chi Lin Nunnery</div>
+                    
+                    <div class="location-title">Chi Lin Nunnery - Nơi Bình Yên Giữa Lòng Thành Phố</div>
+                    <div class="location-desc">
+                        Chi Lin Nunnery và Vườn Nam Liên (Nan Lian Garden) là một ốc đảo xanh mát, tách biệt hoàn toàn khỏi sự ồn ào của đô thị. Với **kiến trúc gỗ tinh xảo theo phong cách Đường, hồ sen thanh tịnh và những cây bonsai được cắt tỉa cầu kỳ**, nơi đây mang đến một cảm giác an nhiên, tự tại. Hoàn hảo cho những bức ảnh tĩnh vật hoặc chân dung mang tính thiền định.
+                    </div>
+
+                    <div class="shot-tips">
+                        <strong>📸 Góc Chụp "Đắt Giá" & Hướng Dẫn:</strong>
+                        <ul>
+                            <li><strong>Hành lang "Thiền Định":</strong> Chụp dọc hành lang gỗ dài, lấy độ sâu và các cột gỗ đối xứng. Một hoặc hai thành viên đi bộ chậm rãi, hoặc ngồi thiền ở cuối hành lang, tạo cảm giác tĩnh lặng.</li>
+                            <li><strong>Hồ sen & Cảnh quan:</strong> Tập trung chụp những bông sen nở rộ trên hồ, hoặc cầu Vàng Pavilion bắc qua hồ. Sử dụng chế độ chụp macro để lấy chi tiết của hoa sen, hoặc góc rộng để bao quát toàn bộ cảnh quan.</li>
+                            <li><strong>Chân dung "Thanh Tịnh":</strong> Chụp một thành viên đang chiêm ngưỡng cảnh vật, với background là vườn cây hoặc kiến trúc chùa. Focus vào cảm xúc bình yên, thư thái.</li>
+                        </ul>
+                    </div>
+                    <div class="search-keywords">
+                        <strong>🔍 Search & Verify Visuals:</strong> "Chi Lin Nunnery Hong Kong wood architecture", "Nan Lian Garden lotus pond", "Chi Lin Nunnery tranquil photography"
+                    </div>
+
+                    <div class="food-section">
+                        <strong>🥢 Ăn Trưa "Thanh Đạm & Tinh Tế" (Trong hoặc gần Chi Lin Nunnery):</strong>
+                        <ul>
+                            <li><strong>Địa điểm:</strong> Nhà hàng chay trong khu vực Thiền Viện hoặc các quán ăn chay lân cận.</li>
+                            <li><strong>Visual Food:</strong> Các món chay được trình bày tinh tế, màu sắc tươi mát của rau củ. Chụp cận cảnh món ăn với ánh sáng tự nhiên.</li>
+                            <li><strong>Budget:</strong> ~120 HKD/người.</li>
+                        </ul>
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1620067694468-b7100b73c9f2?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Chi Lin Nunnery Architecture">
+                            <div class="image-caption"><strong>Chi Lin Nunnery</strong><br><span>Kiến trúc gỗ tinh xảo, thanh tịnh.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1547844075-8ecae0e6f663?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Nan Lian Garden Pond">
+                            <div class="image-caption"><strong>Hồ sen Nan Lian Garden</strong><br><span>Vẻ đẹp yên bình, tĩnh lặng.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chiều Tối: The Peak - Đại Cảnh Kết Phim Lãng Mạn -->
+                <div class="time-block">
+                    <div class="time-label">16:00 - 21:00 | Chiều Tối - Victoria Peak (The Peak)</div>
+                    
+                    <div class="location-title">Victoria Peak - Đỉnh Cao Của Mọi Cảm Xúc</div>
+                    <div class="location-desc">
+                        Chuyến đi Hong Kong sẽ không trọn vẹn nếu thiếu The Peak. Leo lên đỉnh núi bằng Peak Tram sẽ là một trải nghiệm đáng nhớ. Từ đây, bạn sẽ có cái nhìn **panorama tuyệt đẹp về toàn cảnh thành phố, Victoria Harbour và các hòn đảo xung quanh**, đặc biệt là vào thời điểm hoàng hôn và khi thành phố lên đèn. Đây là "đại cảnh" cuối phim, nơi cảm xúc thăng hoa.
+                    </div>
+
+                    <div class="shot-tips">
+                        <strong>📸 Góc Chụp "Đắt Giá" & Hướng Dẫn:</strong>
+                        <ul>
+                            <li><strong>"Hoàng hôn ngoạn mục":</strong> Đến The Peak khoảng 16:00-16:30 để đón hoàng hôn. Chụp silhouette cả nhóm trước nền trời rực rỡ. Focus vào màu sắc chuyển động của bầu trời.</li>
+                            <li><strong>"Thành phố lên đèn":</strong> Khi thành phố bắt đầu sáng đèn, chụp panorama toàn cảnh. Sử dụng chế độ ban đêm hoặc tripod để tránh rung, lấy chi tiết ánh đèn lung linh.</li>
+                            <li><strong>"Khoảnh khắc lãng mạn":</strong> Các cặp đôi có thể chụp ảnh nắm tay, hoặc ôm nhau trước khung cảnh lãng mạn này. Sử dụng ánh sáng từ thành phố làm bokeh phía sau.</li>
+                            <li><strong>The Peak Tram:</strong> Chụp cảnh Peak Tram leo lên/xuống dốc, tạo cảm giác chuyển động.</li>
+                        </ul>
+                    </div>
+                    <div class="search-keywords">
+                        <strong>🔍 Search & Verify Visuals:</strong> "Victoria Peak Hong Kong sunset", "The Peak Hong Kong night panorama", "Peak Tram view photography"
+                    </div>
+
+                    <div class="food-section">
+                        <strong>🍽️ Ăn Tối "Trên Đỉnh Thế Giới" (Tại The Peak):</strong>
+                        <ul>
+                            <li><strong>Địa điểm:</strong> Các nhà hàng hoặc quán ăn tại Peak Tower hoặc Peak Galleria.</li>
+                            <li><strong>Visual Food:</strong> Bữa tối lãng mạn với món Tây hoặc fusion, thưởng thức cùng một ly rượu vang và view triệu đô.</li>
+                            <li><strong>Budget:</strong> ~200 HKD/người (có thể cao hơn tùy nhà hàng, nhưng xứng đáng cho trải nghiệm này).</li>
+                        </ul>
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1549480112-9118e69222c1?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Victoria Peak Night View">
+                            <div class="image-caption"><strong>Victoria Peak</strong><br><span>Toàn cảnh Hong Kong lấp lánh về đêm.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1507963489814-c68962002dd9?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Victoria Peak Sunset">
+                            <div class="image-caption"><strong>Hoàng hôn The Peak</strong><br><span>Bầu trời rực rỡ chuyển màu.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1555546252-a5e2f759c5d0?q=80&w=1926&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="The Peak Tram">
+                            <div class="image-caption"><strong>The Peak Tram</strong><br><span>Hành trình độc đáo lên đỉnh.</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <            <!-- NGÀY 4 - KỊCH BẢN 1: MUA SẮM, ẨM THỰC CAO CẤP & CÔNG VIÊN THƯ GIÃN -->
+            <div class="day-section">
+                <div class="day-header">
+                    <div class="day-number">4</div>
+                    <div class="day-info">
+                        <h2>Kennedy Town → Central / Causeway Bay → Sân Bay</h2>
+                        <p>🎥 Trải Nghiệm Sáng Sớm Local, Mua Sắm Cao Cấp & Thư Giãn Giữa Lòng Đô Thị</p>
+                        <span class="theme-tag">Kiểu TVB: Đời sống bản địa, shopping sang chảnh, hẹn hò lãng mạn, phút cuối chia ly</span>
+                    </div>
+                </div>
+
+                <!-- Sáng Sớm -->
+                <div class="time-block">
+                    <div class="time-label">07:00 - 09:30 | Sáng Sớm - Kennedy Town Local Experience</div>
+                    
+                    <div class="location-title">Kennedy Town - "Cà Phê View Biển" & Sáng Sớm Bình Yên</div>
+                    <div class="location-desc">
+                        Bắt đầu ngày cuối cùng bằng việc khám phá Kennedy Town, một khu dân cư yên bình nhưng đầy sức sống ở phía Tây đảo Hong Kong. Nổi tiếng với các quán cà phê có view biển và không khí thoáng đãng, đây là nơi lý tưởng để thưởng thức bữa sáng nhẹ nhàng, ngắm nhìn biển cả và bắt gặp những chiếc taxi đỏ mang tính biểu tượng.
+                        <br>
+                        <strong>Lưu ý quan trọng:</strong> Ngay sau bữa sáng, hãy quay về khách sạn làm thủ tục check-out và gửi hành lý tại quầy lễ tân. Hoặc nếu bạn bay với Cathay Pacific/hãng có dịch vụ, hãy đến Ga Hong Kong (Central) để làm thủ tục In-Town Check-in cho hành lý và lấy Boarding Pass sớm nhất có thể. Điều này sẽ giúp bạn thoải mái tận hưởng các hoạt động còn lại mà không vướng bận hành lý.
+                    </div>
+
+                    <div class="shot-tips">
+                        <strong>📸 Góc chụp & Hướng dẫn:</strong>
+                        <ul>
+                            <li><strong>Cafe view biển:</strong> Chụp ảnh tại % Arabica Kennedy Town (nếu mở cửa sớm), lấy khung cảnh biển, bến tàu và những con phố yên tĩnh làm nền. Một bạn cầm ly cà phê, nhìn ra biển đầy suy tư.</li>
+                            <li><strong>Taxi đỏ:</strong> Bắt khoảnh khắc những chiếc taxi đỏ lướt qua đường ven biển, tạo hiệu ứng chuyển động hoặc chụp cận cảnh biển hiệu taxi.</li>
+                            <li><strong>Đường phố buổi sáng:</strong> Ghi lại cảnh người dân địa phương đi bộ tập thể dục, dắt chó đi dạo, cảm nhận nhịp sống chậm rãi buổi sớm của Hong Kong.</li>
+                        </ul>
+                    </div>
+                    <div class="search-keywords">
+                        <strong>🔍 Search keywords:</strong> "% Arabica Kennedy Town", "Kennedy Town waterfront morning", "Hong Kong red taxi Kennedy Town"
+                    </div>
+
+                    <div class="food-section">
+                        <strong>☕ Ăn sáng nhẹ nhàng kiểu phương Tây/Local:</strong>
+                        <p><strong>Gợi ý: % Arabica Kennedy Town (cà phê & bánh mì), hoặc một tiệm bánh mì/cafe địa phương.</strong></p>
+                        <p><strong>Món gợi ý:</strong> Cà phê ngon, bánh mì nướng (toast), sandwich. Hoặc nếu muốn địa phương hơn: một chén cháo trứng bắc thảo tại quán Congee gần đó.</p>
+                        <p><strong>Budget:</strong> ~50-80 HKD/người.</p>
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b3f4?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="% Arabica Kennedy Town Coffee Shop View">
+                            <div class="image-caption"><strong>% Arabica Kennedy Town</strong><br><span>Cà phê và view biển sáng sớm.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1579297693635-c3f25c77a3d3?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Hong Kong Red Taxi Kennedy Town">
+                            <div class="image-caption"><strong>Taxi đỏ</strong><br><span>Lướt qua trên đường ven biển Kennedy Town.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Giữa Sáng -->
+                <div class="time-block">
+                    <div class="time-label">09:30 - 12:30 | Mua Sắm & Tham Quan - Central / Causeway Bay</div>
+                    
+                    <div class="location-title">Central / Causeway Bay - Thiên Đường Mua Sắm</div>
+                    <div class="location-desc">
+                        Di chuyển đến khu Central hoặc Causeway Bay để tận hưởng buổi sáng mua sắm cuối cùng.
+                        <br>
+                        <strong>Central:</strong> Các trung tâm thương mại sang trọng như IFC Mall, Landmark. Các cửa hàng hiệu cao cấp, cũng như các cửa hàng lưu niệm độc đáo.
+                        <br>
+                        <strong>Causeway Bay:</strong> Khu mua sắm sầm uất với các trung tâm như Times Square, Hysan Place, Sogo. Nơi đây có đa dạng mặt hàng từ thời trang, mỹ phẩm đến đồ điện tử.
+                        <br>
+                        Đây là thời điểm lý tưởng để tìm mua quà lưu niệm chất lượng, mỹ phẩm, thời trang hoặc đơn giản là dạo phố ngắm nhìn sự sầm uất của Hong Kong.
+                    </div>
+
+                    <div class="shot-tips">
+                        <strong>📸 Góc chụp & Hướng dẫn:</strong>
+                        <ul>
+                            <li><strong>Kiến trúc hiện đại:</strong> Chụp các tòa nhà chọc trời và trung tâm thương mại với kiến trúc độc đáo, tạo cảm giác về một thành phố hiện đại và năng động.</li>
+                            <li><strong>Phố đông đúc:</strong> Chụp cảnh dòng người tấp nập mua sắm, các biển hiệu quảng cáo lớn.</li>
+                            <li><strong>Cận cảnh sản phẩm:</strong> Chụp các món đồ lưu niệm, thời trang bạn vừa mua hoặc đang xem.</li>
+                            <li>Quay vlog: "Hong Kong Shopping Spree" - quay cảnh nhóm đang khám phá các cửa hàng, mua sắm vui vẻ.</li>
+                        </ul>
+                    </div>
+                    <div class="search-keywords">
+                        <strong>🔍 Search keywords:</strong> "IFC Mall Hong Kong", "Landmark Hong Kong luxury shopping", "Times Square Causeway Bay", "Hysan Place Hong Kong"
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1596706788509-32210852e673?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="IFC Mall Hong Kong Shopping">
+                            <div class="image-caption"><strong>IFC Mall Central</strong><br><span>Trung tâm mua sắm hiện đại.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1596706788509-32210852e673?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Causeway Bay Shopping Street">
+                            <div class="image-caption"><strong>Causeway Bay</strong><br><span>Phố mua sắm sầm uất, biển hiệu lớn.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trưa -->
+                <div class="time-block">
+                    <div class="time-label">12:30 - 14:00 | Bữa Trưa Cao Cấp Hơn - Dim Sum hoặc Western Fusion</div>
+                    
+                    <div class="location-title">Bữa Trưa Sang Trọng Tại Central / Admiralty</div>
+                    <div class="location-desc">
+                        Thưởng thức một bữa trưa đặc biệt hơn để khép lại hành trình. Khu vực Central và Admiralty có nhiều nhà hàng Dim Sum cao cấp hoặc các nhà hàng Fusion với không gian đẹp, phục vụ tốt.
+                        <br>
+                        <strong>Gợi ý:</strong>
+                        <ul>
+                            <li><strong>Dim Sum:</strong> Mott 32 (Central), Duddell's (Central) cho trải nghiệm Dim Sum đẳng cấp.</li>
+                            <li><strong>Western/Fusion:</strong> The Continental (Admiralty), Zuma (Central) nếu muốn thay đổi khẩu vị.</li>
+                        </ul>
+                        Đây sẽ là một bữa trưa đáng nhớ, sang trọng hơn so với các bữa ăn đường phố.
+                    </div>
+
+                    <div class="food-section">
+                        <strong>🍽️ Bữa trưa "sang chảnh" cuối cùng:</strong>
+                        <p><strong>Gợi ý: Mott 32 (Central) hoặc Duddell's (Central) cho Dim Sum; The Continental (Admiralty) cho Western/Fusion.</strong></p>
+                        <p><strong>Món gợi ý:</strong> Các món Dim Sum sáng tạo, thịt nướng cao cấp, hoặc các món ăn quốc tế.</p>
+                        <p><strong>Budget:</strong> ~250-400 HKD/người (có thể cao hơn tùy nhà hàng và món gọi).</p>
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1596706788509-32210852e673?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Mott 32 Interior">
+                            <div class="image-caption"><strong>Mott 32</strong><br><span>Nội thất sang trọng và Dim Sum đẳng cấp.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1596706788509-32210852e673?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Duddell's Dim Sum">
+                            <div class="image-caption"><strong>Duddell's</strong><br><span>Dim Sum nghệ thuật trong không gian gallery.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chiều -->
+                <div class="time-block">
+                    <div class="time-label">14:00 - 16:30 | Thư Giãn & Khám Phá - Hong Kong Park / Zoological and Botanical Gardens</div>
+                    
+                    <div class="location-title">Hong Kong Park hoặc Hong Kong Zoological and Botanical Gardens</div>
+                    <div class="location-desc">
+                        Sau bữa trưa và mua sắm, dành thời gian thư giãn tại một trong những lá phổi xanh của thành phố.
+                        <br>
+                        <strong>Hong Kong Park (Central):</strong> Một ốc đảo xanh mát giữa lòng các tòa nhà chọc trời. Có thác nước, ao cá, nhà kính và đặc biệt là nhà chim lớn (Aviary) với hàng trăm loài chim. Đây là nơi lý tưởng để đi dạo, chụp ảnh "sống ảo" với thiên nhiên.
+                        <br>
+                        <strong>Hong Kong Zoological and Botanical Gardens (Central):</strong> Khu vườn bách thảo và sở thú lâu đời nhất Hong Kong, với nhiều loài thực vật quý hiếm và động vật. Một không gian yên bình để trốn khỏi sự ồn ào của thành phố.
+                        <br>
+                        Cả hai đều nằm gần khu Central, dễ dàng di chuyển và là nơi tuyệt vời để chụp những bức ảnh cuối cùng với không khí trong lành, khác biệt hẳn so với các khu phố đông đúc.
+                    </div>
+
+                    <div class="shot-tips">
+                        <strong>📸 Góc chụp & Hướng dẫn:</strong>
+                        <ul>
+                            <li><strong>Hong Kong Park:</strong> Chụp tại thác nước, cây cầu vòm, nhà kính với cây xanh nhiệt đới. Ở Aviary, chụp những chú chim đầy màu sắc.</li>
+                            <li><strong>Zoological and Botanical Gardens:</strong> Chụp với các loài cây cổ thụ, hoa lạ, và các loài động vật (linh trưởng, chim).</li>
+                            <li>Chụp nhóm đang tản bộ thư thái, cười đùa trong khung cảnh thiên nhiên xanh mát.</li>
+                        </ul>
+                    </div>
+                    <div class="search-keywords">
+                        <strong>🔍 Search keywords:</strong> "Hong Kong Park Aviary", "Hong Kong Park waterfall", "Hong Kong Zoological and Botanical Gardens"
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1596706788509-32210852e673?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Hong Kong Park Aviary">
+                            <div class="image-caption"><strong>Hong Kong Park Aviary</strong><br><span>Nhà chim lớn với nhiều loài.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1596706788509-32210852e673?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Hong Kong Park Waterfall">
+                            <div class="image-caption"><strong>Thác nước nhân tạo</strong><br><span>Trong Hong Kong Park.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cuối Chiều -->
+                <div class="time-block">
+                    <div class="time-label">16:30 - 18:00 | Bữa Ăn Nhẹ & Di Chuyển Đến Ga Airport Express</div>
+                    
+                    <div class="location-title">Ăn Nhẹ & Di Chuyển Chuẩn Bị Ra Sân Bay</div>
+                    <div class="location-desc">
+                        Kết thúc ngày dài bằng một bữa ăn nhẹ hoặc đồ uống tại khu vực Central. Sau đó, di chuyển đến Ga Hong Kong để lên tàu Airport Express.
+                        <br>
+                        Nếu bạn đã In-Town Check-in hành lý, bạn chỉ cần lên tàu. Nếu chưa, hãy tính thêm thời gian đến sớm hơn một chút để làm thủ tục ở sân bay.
+                    </div>
+
+                    <div class="food-section">
+                        <strong>🍰 Ăn nhẹ buổi chiều:</strong>
+                        <p><strong>Gợi ý:</strong> Một quán cà phê nhỏ ở Central, hoặc mua take-away bánh ngọt/trà sữa để thưởng thức trên đường ra sân bay.</p>
+                        <p><strong>Budget:</strong> ~50-80 HKD/người.</p>
+                    </div>
+                </div>
+
+                <!-- Ra Sân Bay -->
+                <div class="time-block">
+                    <div class="time-label">18:00 - 19:00 | Di Chuyển Ra Sân Bay</div>
+                    
+                    <div class="location-title">Hong Kong International Airport (HKIA)</div>
+                    <div class="location-desc">
+                        Từ Ga Hong Kong (Central), bạn sẽ lên tàu Airport Express. Chuyến đi mất khoảng 24 phút để đến sân bay.
+                        <br>
+                        Với việc đã check-in hành lý từ trước (nếu có), bạn có thể thoải mái di chuyển thẳng vào khu vực an ninh và cổng khởi hành. Nếu chưa, hãy nhanh chóng làm thủ tục check-in tại sân bay.
+                        <br>
+                        <strong>Mục tiêu:</strong> Có mặt tại sân bay trước 18:30 để có đủ 2.5-3 tiếng cho các thủ tục.
+                    </div>
+
+                    <div class="image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1596706788509-32210852e673?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Airport Express Interior">
+                            <div class="image-caption"><strong>Airport Express</strong><br><span>Nội thất tiện nghi của tàu Airport Express.</span></div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1596706788509-32210852e673?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Hong Kong International Airport Departure Hall">
+                            <div class="image-caption"><strong>Sân bay HKIA</strong><br><span>Khu vực check-in và khởi hành.</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SUMMARY BOX: Hồi ức và kế hoạch cho những chuyến đi tiếp theo -->
+            <div class="summary-box">
+                <div class="summary-content">
+                    <h3>📊 Tóm Tắt & Checklist Cuối Phim</h3>
+                    <div class="summary-stats">
+                        <div class="stat">
+                            <div class="stat-number">12+</div>
+                            <div class="stat-label">Điểm Check-in Đỉnh Cao</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">40+</div>
+                            <div class="stat-label">Góc Chụp "Visual Gold"</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">~800 HKD</div>
+                            <div class="stat-label">Food Budget/Người</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">🏆</div>
+                            <div class="stat-label">Trải Nghiệm Điện Ảnh 5 Sao</div>
+                        </div>
+                    </div>
+                    <p style="margin-top: 30px; font-size: 1.15em; line-height: 1.8; font-weight: 500; text-shadow: 1px 1px 2px rgba(0,0,0,0.2);">
+                        ✅ <strong>The Director's Cut Checklist:</strong> Octopus Card (full credit!), Power Bank (always charged!), Google Maps & OpenRice (our trusty guides!), Cash & Cards (for all those food adventures!), Comfy Shoes (we're walking a lot!), and of course, **YOUR CAMERA GEAR** (fully charged and ready to capture cinematic magic!).
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer: Lời kết cho một câu chuyện đẹp -->
+        <div class="footer">
+            <p>🎬 <strong>Hong Kong - An Unforgettable Cinematic Journey.</strong></p>
+            <p>This itinerary was crafted with the heart of a visual storyteller, a food enthusiast, and a true admirer of Hong Kong's unique charm.</p>
+            <p style="margin-top: 20px; font-size: 0.95em; color: #bbb;">
+                Hy vọng mỗi điểm đến, mỗi góc chụp, mỗi món ăn sẽ là một khung hình đắt giá trong cuốn phim kỷ niệm của bạn.<br>
+                Hãy để Hong Kong kể câu chuyện của mình qua lăng kính của bạn. Chúc chuyến đi của nhóm bạn tràn ngập **những khoảnh khắc triệu view!** 🇭🇰✨
+            </p>
+        </div>
+    </div>
+</body>
+</html>
